@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Choose Plan & Pay</title>
+
+  <link rel="stylesheet" href="plan.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+</head>
+<body>
+
+<header class="navbar">
+  
+  <div class="logo">
+    <img src="craiyon_133922_image.png" alt="My Cooking My Style">
+  </div>
+
+  <nav class="menu">
+    <a href="home.html">Home</a>
+    <a href="courseformat.html">Courses</a>
+    <a href="blog.html">Blogs</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <div class="right-section">
+    <span class="icon cart"><img src="cart (1).png"></span>
+    <span class="icon user"><img src="user-circle.png"></span>
+    <button class="signin-btn">Sign In</button>
+  </div>
+</header>
+<br><br>
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Georgia, serif;
+}
+
+body{
+    background:#000;
+    color:#fff;
+    padding:30px;
+}
+
+.container{
+    max-width:720px;
+    margin:auto;
+}
+
+.premium{
+    color:#4da3ff;
+    margin-bottom:10px;
+}
+.premium::before{content:"✔ ";}
+
+.plan-card{
+    background:linear-gradient(135deg,#6a2ca0,#0b567a);
+    padding:25px;
+    border-radius:16px;
+    margin-bottom:30px;
+}
+.plan{
+    display:flex;
+    justify-content:space-between;
+    padding:12px 0;
+    cursor:pointer;
+}
+.plan.active{
+    font-weight:bold;
+    text-decoration:underline;
+}
+
+.summary{
+    margin-bottom:40px;
+}
+.summary h3{
+    display:flex;
+    justify-content:space-between;
+}
+.sub{
+    font-size:14px;
+    color:#bbb;
+    margin-bottom:20px;
+}
+
+.timeline{
+    position:relative;
+    padding-left:25px;
+}
+.timeline::before{
+    content:"";
+    position:absolute;
+    left:6px;
+    top:0;
+    height:100%;
+    width:2px;
+    background:#fff;
+}
+.step{
+    margin-bottom:22px;
+    position:relative;
+}
+.step::before{
+    content:"";
+    position:absolute;
+    left:-20px;
+    top:6px;
+    width:10px;
+    height:10px;
+    background:#fff;
+    border-radius:50%;
+}
+
+.pay-box{
+    background:linear-gradient(135deg,#ff8c2a,#8a3cff);
+    padding:25px;
+    border-radius:16px;
+}
+.method{
+    background:#fff;
+    color:#000;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:12px 16px;
+    border-radius:8px;
+    margin-bottom:12px;
+    cursor:pointer;
+}
+.method.active{
+    outline:3px solid #000;
+}
+
+.continue{
+    margin-top:40px;
+    width:100%;
+    padding:16px;
+    font-size:20px;
+    font-weight:bold;
+    border:none;
+    background:#17a532;
+    color:#fff;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+.result{
+    display:none;
+}
+.result h3{
+    display:flex;
+    justify-content:space-between;
+}
+.gpay{
+    margin-top:40px;
+}
+.gpay span{
+    color:#ffd600;
+}
+.gpay-btn{
+    margin-top:30px;
+    width:100%;
+    padding:16px;
+    background:#17a532;
+    border:none;
+    color:#fff;
+    font-size:20px;
+    border-radius:8px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container" id="screen1">
+
+    <div class="premium">Premium</div>
+    <h2>Choose Your Plans</h2><br>
+
+    <div class="plan-card">
+        <div class="plan active" onclick="selectPlan(3,1499,19,this)">
+            <span>3 Months Plan</span><span>₹1,499 / $19</span>
+        </div>
+        <div class="plan" onclick="selectPlan(6,3999,49,this)">
+            <span>6 Months Plan</span><span>₹3,999 / $49</span>
+        </div>
+        <div class="plan" onclick="selectPlan(12,12999,149,this)">
+            <span>12 Months Plan</span><span>₹12,999 / $149</span>
+        </div>
+    </div>
+
+    <div class="summary">
+        <h3><span>Select Monthly Plan</span><span id="price">₹1,499 / $19</span></h3>
+        <div class="sub">1 Premium Account <span style="float:right" id="duration">For 3 months</span></div>
+
+        <div class="timeline">
+            <div class="step" id="t1">Today 3 months for ₹1,499</div>
+            <div class="step" id="t2">Starting Sep 23, 2025: ₹1,499/months</div>
+            <div class="step" id="t3">End of the day plan, Dec 23, 2025: ₹1,499/months</div>
+        </div>
+    </div>
+
+    <h3>Choose How To Pay</h3><br>
+
+    <div class="pay-box">
+        <div class="method active" onclick="selectPay('Google Pay',this)">Google Pay ✔</div>
+        <div class="method" onclick="selectPay('PhonePe',this)">PhonePe ✔</div>
+        <div class="method" onclick="selectPay('UPI',this)">UPI ✔</div>
+        <div class="method" onclick="selectPay('VISA',this)">VISA ✔</div>
+    </div>
+
+    <button class="continue" onclick="continuePay()">Continue To pay</button>
+</div>
+
+
+<div class="container result" id="screen2">
+    <h3><span>Select Monthly Plan</span><span id="rprice"></span></h3>
+    <div class="sub">1 Premium Account <span style="float:right" id="rduration"></span></div>
+
+    <div class="timeline">
+        <div class="step" id="rt1"></div>
+        <div class="step" id="rt2"></div>
+        <div class="step" id="rt3"></div>
+    </div>
+
+    <div class="gpay">
+        Selected <span id="paymethod"></span>
+    </div>
+
+    <button class="gpay-btn" id="paybtn"></button>
+</div>
+
+
+<script>
+let months=3, price=1499, usd=19, pay="Google Pay";
+
+function selectPlan(m,p,u,el){
+    months=m; price=p; usd=u;
+    document.querySelectorAll('.plan').forEach(x=>x.classList.remove('active'));
+    el.classList.add('active');
+
+    document.getElementById("price").innerText=`₹${price} / $${usd}`;
+    document.getElementById("duration").innerText=`For ${months} months`;
+    document.getElementById("t1").innerText=`Today ${months} months for ₹${price}`;
+    document.getElementById("t2").innerText=`Starting Sep 23, 2025: ₹${Math.round(price/months)}/months`;
+    document.getElementById("t3").innerText=`End of the day plan, Dec 23, 2025: ₹${Math.round(price/months)}/months`;
+}
+
+function selectPay(p,el){
+    pay=p;
+    document.querySelectorAll('.method').forEach(x=>x.classList.remove('active'));
+    el.classList.add('active');
+}
+function continuePay(){
+    document.getElementById("screen1").style.display="none";
+    document.getElementById("screen2").style.display="block";
+
+    rprice.innerText=`₹${price} / $${usd}`;
+    rduration.innerText=`For ${months} months`;
+    rt1.innerText=`Today ${months} months for ₹${price}`;
+    rt2.innerText=`Starting Sep 23, 2025: ₹${Math.round(price/months)}/months`;
+    rt3.innerText=`End of the day plan, Dec 23, 2025: ₹${Math.round(price/months)}/months`;
+    paymethod.innerText=pay;
+    paybtn.innerText=`${pay.toLowerCase()} ${price}`;
+}
+
+
+
+</script>
+<br><br>
+<footer class="main-footer">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <img src="craiyon_133922_image.png" alt="My Cooking My Style Logo" class="logo-image">
+            </div>
+
+            <div class="footer-links">
+                <h4 class="link-heading">Quick Links</h4>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Explore Classes</a></li>
+                    <li><a href="#">Pricing</a></li>
+                    <li><a href="#">Testimonials</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-support">
+                <h4 class="link-heading">Support</h4>
+                <ul>
+                    <li><a href="#">FAQs</a></li>
+                    <li><a href="#">Help Center</a></li>
+                    <li><a href="#">Terms & Conditions</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-contact">
+                <h4 class="link-heading">Get in Touch</h4>
+                <p>Chennai, Guindy</p>
+                <p>91+3894827403</p>
+                <p>Nazer003@gamil.com</p>
+            </div>
+        </div>
+
+        <div class="footer-legal">
+            <a href="#">Terms & Service</a>
+            <a href="#">Privacy & Policy</a>
+        </div>
+    </footer>
+</body>
+</html>

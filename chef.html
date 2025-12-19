@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Cooking My Style</title>
+  <link rel="stylesheet" href="chef.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+</head>
+<body>
+
+<header class="navbar">
+
+  <div class="logo">
+    <img src="craiyon_133922_image.png" alt="My Cooking My Style">
+  </div>
+
+  <nav class="menu">
+    <a href="home.html">Home</a>
+    <a href="courseformat.html">Courses</a>
+            <a href="dishes.html">  Dishes</a>
+                        <a href="plan.html">  Plan</a>
+
+
+    <a href="blog.html">Blogs</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <div class="right-section">
+    <span class="icon cart"><img src="cart (1).png"></span>
+    <span class="icon user"><img src="user-circle.png"></span>
+    <button class="signin-btn">Sign In</button>
+  </div>
+</header>
+<br><br>
+
+<title>Trained Chefs</title>
+
+<style>
+body{
+
+  font-family: Arial, Helvetica, sans-serif;
+  background:#000;
+  color:#fff;
+
+}
+
+/* ---------- TITLE ---------- */
+.title{
+  text-align:center;
+  font-size:26px;
+  font-weight:bold;
+  margin:30px 0;
+  text-decoration: underline;
+  text-decoration-color:#00bfff;
+  
+  width: 1200px;
+  margin-left: 200px;
+}
+
+/* ---------- CHEF CARDS ---------- */
+.chef-cards{
+  display:flex;
+  gap:24px;
+  justify-content:center;
+  padding:0 40px;
+}
+
+.card{
+  width:230px;
+  background:#111;
+  border-radius:14px;
+  overflow:hidden;
+}
+
+.card img{
+  width:100%;
+  height:260px;
+  object-fit:cover;
+}
+
+.card-info{
+  background:#ffc400;
+  color:#000;
+  padding:10px;
+  font-size:14px;
+}
+
+.card-info b{
+  display:block;
+}
+
+.rating{
+  display:flex;
+  justify-content:space-between;
+  margin-top:4px;
+  font-size:13px;
+}
+
+/* ---------- MAIN SECTION ---------- */
+.main{
+  display:flex;
+  gap:40px;
+  padding:40px;
+}
+
+/* ---------- ABOUT ---------- */
+.about{
+  width:45%;
+}
+
+.about h2{
+  font-size:22px;
+  margin-bottom:12px;
+}
+
+.about p{
+  font-size:14px;
+  line-height:1.6;
+  color:#ddd;
+}
+
+/* ---------- IMAGE ---------- */
+.profile-img img{
+  width:260px;
+  border-radius:18px;
+}
+
+/* ---------- FILTER PANEL ---------- */
+.filters{
+  background:#7a3f10;
+  padding:20px;
+  border-radius:16px;
+  width:220px;
+}
+
+.filter{
+  background:#fff;
+  color:#000;
+  padding:10px 12px;
+  border-radius:10px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:12px;
+  font-size:14px;
+}
+
+.toggle{
+  width:22px;
+  height:22px;
+  border-radius:50%;
+  background:#eee;
+  border:1px solid #ccc;
+}
+</style>
+</head>
+
+<body>
+
+<div class="title">Trained Chefs</div>
+
+<!-- CHEF CARDS -->
+<div class="chef-cards">
+  <div class="card">
+    <img src="Download AI generated beautuful fast food background with copy space for free.png" />
+    <div class="card-info">
+      <b>Chef: Selvakumar</b>
+      Indian Cooking
+      <div class="rating">⭐ 4.5 <span>● live</span></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="Download AI generated Portrait of confident male chef standing with arms crossed in restaurant kitchen for free.png" />
+    <div class="card-info">
+      <b>Chef: Saravanan</b>
+      Italian Cooking
+      <div class="rating">⭐ 4.5 <span>● live</span></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="download - 2025-09-20T133804.354.png" />
+    <div class="card-info">
+      <b>Chef: Salamon</b>
+      Chinese, Asian Cooking
+      <div class="rating">⭐ 4.5 <span>● live</span></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="Download Chef preparing food in the kitchen at the restaurant_ Professional chef cooking, Gourmet chef cooking in a commercial kitchen, AI Generated for free.png" />
+    <div class="card-info">
+      <b>Chef: Wilson</b>
+      Continental Cooking
+      <div class="rating">⭐ 4.5 <span>● live</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="main">
+
+  <div class="about">
+    <h2>Indian Chef: Selvakumar</h2>
+    <p>
+      Chef Selvakumar is a dedicated culinary professional with over 8–10 years
+      experience in multi-cuisine kitchens, ranging from luxury resorts to
+      high-volume operations. He is skilled in preparing both vegetarian and
+      non-vegetarian dishes, with strengths in recipe development, food
+      presentation, and managing kitchen operations.
+      <br><br>
+      Chef Selvakumar is known for his ability to innovate—working with fresh
+      ingredients, experimenting with flavors, and ensuring high quality and
+      consistency. He also emphasizes efficiency, cost-control, and waste
+      reduction in his cooking processes.
+    </p>
+  </div>
+
+  <div class="profile-img">
+    <img src="https://via.placeholder.com/260x340">
+  </div>
+
+  <div class="filters">
+    <div class="filter">Indian Chef <div class="toggle"></div></div>
+    <div class="filter">Italian Chef <div class="toggle"></div></div>
+    <div class="filter">Chinese Chef <div class="toggle"></div></div>
+    <div class="filter">Continental Chef <div class="toggle"></div></div>
+    <div class="filter">Mexican Chef <div class="toggle"></div></div>
+    <div class="filter">Desserts Chef <div class="toggle"></div></div>
+  </div>
+
+</div>
+<br><br>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Style of Cooking</title>
+
+<style>
+body{
+  margin:0;
+  font-family: Arial, Helvetica, sans-serif;
+  background:#000;
+  color:#fff;
+}
+
+.wrapper{
+  max-width:1200px;
+  margin:0 auto;
+  padding:40px;
+}
+
+.title{
+  text-align:center;
+  font-size:26px;
+  font-weight:bold;
+  margin-bottom:40px;
+}
+
+.content{
+  display:flex;
+  gap:60px;
+}
+
+.text-section{
+  width:65%;
+}
+
+.section{
+  margin-bottom:26px;
+}
+
+.section h3{
+  font-size:16px;
+  font-weight:bold;
+  margin-bottom:8px;
+}
+
+.section ul{
+  padding-left:18px;
+  margin:0;
+}
+
+.section li{
+  font-size:14px;
+  line-height:1.6;
+  color:#ddd;
+}
+
+.images{
+  width:35%;
+  display:flex;
+  flex-direction:column;
+  gap:18px;
+}
+
+.images img{
+  width:100%;
+  border-radius:12px;
+  object-fit:cover;
+}
+</style>
+</head>
+
+<body>
+
+<div class="wrapper">
+
+  <div class="title">Style OF Cooking By Chef Selvakumar</div>
+
+  <div class="content">
+
+    <div class="text-section">
+
+      <div class="section">
+        <h3>Dry Heat Cooking</h3>
+        <ul>
+          <li>Grilling</li>
+          <li>Roasting</li>
+          <li>Baking</li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <h3>Moist Heat Cooking</h3>
+        <ul>
+          <li>Boiling</li>
+          <li>Steaming</li>
+          <li>Poaching</li>
+          <li>Braising</li>
+          <li>Stewing</li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <h3>Frying Techniques</h3>
+        <ul>
+          <li>Deep Frying</li>
+          <li>Shallow Frying</li>
+          <li>Stir Frying</li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <h3>Marination & Spicing</h3>
+        <ul>
+          <li>Use of marinades (yogurt, citrus, spice paste)</li>
+          <li>Dry spice rubs</li>
+          <li>Tempering / Tadka</li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <h3>Slow Cooking / Dum Style</h3>
+        <ul>
+          <li>Cooking with sealed vessel so steam cooks the food gently (like “dum”)</li>
+          <li>Low & slow methods</li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <h3>Fusion & Modern Twists</h3>
+        <ul>
+          <li>Combining traditional Indian techniques or ingredients with international styles</li>
+          <li>Modern plating / presentation</li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <h3>Healthy Preparations</h3>
+        <ul>
+          <li>Low oil cooking</li>
+          <li>Steamed / boiled instead of fried</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="images">
+      <img src="https://via.placeholder.com/300x180" alt="Grilling">
+      <img src="https://via.placeholder.com/300x180" alt="Steaming">
+      <img src="https://via.placeholder.com/300x180" alt="Frying">
+      <img src="https://via.placeholder.com/300x180" alt="Healthy Bowl">
+    </div>
+
+  </div>
+</div>
+
+<br><br>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Popular Dishes</title>
+
+<style>
+body{
+  margin:0;
+  font-family: "Times New Roman", serif;
+  background:#000;
+  color:#fff;
+}
+
+.wrapper{
+  max-width:1200px;
+  margin:0 auto;
+  padding:40px 60px;
+}
+
+.title{
+  text-align:center;
+  font-size:26px;
+  font-weight:bold;
+  margin-bottom:50px;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(2, 1fr);
+  column-gap:90px;
+  row-gap:45px;
+}
+
+.section h3{
+  font-size:15px;
+  margin-bottom:8px;
+}
+
+.card{
+  background:#fff;
+  color:black;
+  border-radius:14px;
+  padding:16px 18px;
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-start;
+  
+}
+
+.card ul{
+  margin:0;
+  padding-left:18px;
+  font-size:14px;
+  line-height:1.55;
+  max-width:65%;
+}
+
+.card img{
+  width:95px;
+  height:95px;
+  border-radius:10px;
+  object-fit:cover;
+}
+</style>
+</head>
+
+<body>
+
+<div class="wrapper">
+
+  <div class="title">Popular Dishes</div>
+
+  <div class="grid">
+
+    <div class="section">
+      <h3>Breakfast & Snacks</h3>
+      <div class="card">
+        <ul>
+          <li>Masala Dosa</li>
+          <li>Idli with Sambar & Chutney</li>
+          <li>Poha</li>
+          <li>Aloo Paratha</li>
+          <li>Upma</li>
+          <li>Vada Pav</li>
+          <li>Pakoras (Onion, Potato, Paneer)</li>
+        </ul>
+        <img src="crispy masala dosa 😋😋.png" alt="">
+      </div>
+    </div>
+
+    <div class="section">
+      <h3>Main Course – Vegetarian</h3>
+      <div class="card">
+        <ul>
+          <li>Paneer Butter Masala</li>
+          <li>Palak Paneer</li>
+          <li>Chole (Chickpea Curry)</li>
+          <li>Dal Tadka / Dal Makhani</li>
+          <li>Baingan Bharta</li>
+          <li>Vegetable Biryani</li>
+          <li>Aloo Gobi (Potato & Cauliflower Curry)</li>
+        </ul>
+        <img src="https://via.placeholder.com/100" alt="">
+      </div>
+    </div>
+
+    <div class="section">
+      <h3>Main Course – Non-Vegetarian</h3>
+      <div class="card">
+        <ul>
+          <li>Butter Chicken</li>
+          <li>Chicken Tikka Masala</li>
+          <li>Rogan Josh (Lamb Curry)</li>
+          <li>Fish Curry (Kerala Style / Goan)</li>
+          <li>Hyderabadi Chicken Biryani</li>
+          <li>Chettinad Chicken</li>
+          <li>Prawn Masala</li>
+        </ul>
+        <img src="https://via.placeholder.com/100" alt="">
+      </div>
+    </div>
+
+    <div class="section">
+      <h3>Rice & Breads</h3>
+      <div class="card">
+        <ul>
+          <li>Jeera Rice</li>
+          <li>Vegetable Pulao</li>
+          <li>Hyderabadi Biryani</li>
+          <li>Roti / Chapati</li>
+          <li>Naan / Garlic Naan</li>
+          <li>Poori with Bhaji</li>
+          <li>Parathas (Stuffed, Plain, Laccha)</li>
+        </ul>
+        <img src="https://via.placeholder.com/100" alt="">
+      </div>
+    </div>
+
+    <div class="section">
+      <h3>Street Food Specials</h3>
+      <div class="card">
+        <ul>
+          <li>Pani Puri / Golgappa</li>
+          <li>Pav Bhaji</li>
+          <li>Dahi Puri</li>
+          <li>Bhel Puri</li>
+          <li>Kathi Roll</li>
+          <li>Chole Bhature</li>
+          <li>Samosa with Chutney</li>
+        </ul>
+        <img src="https://via.placeholder.com/100" alt="">
+      </div>
+    </div>
+
+    <div class="section">
+      <h3>Desserts & Sweets</h3>
+      <div class="card">
+        <ul>
+          <li>Gulab Jamun</li>
+          <li>Rasgulla</li>
+          <li>Jalebi</li>
+          <li>Kheer (Rice Pudding)</li>
+          <li>Gajar ka Halwa</li>
+          <li>Rasmalai</li>
+          <li>Mysore Pak</li>
+        </ul>
+        <img src="https://via.placeholder.com/100" alt="">
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<br><br>
+<br><br>
+<footer class="main-footer">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <img src="craiyon_133922_image.png" alt="My Cooking My Style Logo" class="logo-image">
+            </div>
+
+            <div class="footer-links">
+                <h4 class="link-heading">Quick Links</h4>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Explore Classes</a></li>
+                    <li><a href="#">Pricing</a></li>
+                    <li><a href="#">Testimonials</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-support">
+                <h4 class="link-heading">Support</h4>
+                <ul>
+                    <li><a href="#">FAQs</a></li>
+                    <li><a href="#">Help Center</a></li>
+                    <li><a href="#">Terms & Conditions</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-contact">
+                <h4 class="link-heading">Get in Touch</h4>
+                <p>Chennai, Guindy</p>
+                <p>91+3894827403</p>
+                <p>Nazer003@gamil.com</p>
+            </div>
+        </div>
+
+        <div class="footer-legal">
+            <a href="#">Terms & Service</a>
+            <a href="#">Privacy & Policy</a>
+        </div>
+    </footer>
+</html>
+</body>
+</html>
+
